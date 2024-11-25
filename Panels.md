@@ -7,6 +7,6 @@ Dimensions:
 
 No decision has been taken yet for the front door. Specifically whether it will be hinged, sliding or attached with magnets. Dimensions of front panel depend on design choice, therefore not yet given.
 
-Also, no ceiling extender has been printed yet. As that can be done on an ad-hoc base, it may be done if or when needed. Top board only rests on the printer now, not fixed to it.
+Also, no ceiling riser has been printed yet. As that can be done on an ad-hoc base, it may be done if or when needed. Top board only rests on the printer now, not fixed to it. I may instead simply build a rectangular frame from four narrow Acryl strips and attach the wooden top with four modesty blocks.
 
 Drilling holes into acryl is best done with a metal drill bit at low speed.
