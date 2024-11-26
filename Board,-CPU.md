@@ -8,5 +8,7 @@ Slave CPU: [STM32F103xE](https://www.alldatasheet.com/datasheet-pdf/view/303541/
 
 ethernet: 100 Mbit/s
 
+time to boot: about 35 seconds from power on to klipper waiting for input on external monitor.
+
 
 
