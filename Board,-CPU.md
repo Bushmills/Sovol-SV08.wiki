@@ -2,7 +2,7 @@ SoC: Allwinner H616 (Quad core Cortex A53)
 
 RAM: 1 GB
 
-eMMC: 8 GB, on socket. Can potentially be replaced against a higher capacity flash module.
+eMMC: 8 GB, on socket. Can be replaced against a higher capacity flash (32 GB) module.
 
 Slave CPU: [STM32F103xE](https://www.alldatasheet.com/datasheet-pdf/view/303541/STMICROELECTRONICS/STM32F103xE.html)
 
