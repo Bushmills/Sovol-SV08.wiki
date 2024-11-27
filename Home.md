@@ -8,6 +8,8 @@ Collected information, pertaining to the Sovol-SV08 3D printer.
 
 [[Board, CPU]]
 
+[[Hotend, Nozzles]]
+
 * Software:
 
 [[root]]
