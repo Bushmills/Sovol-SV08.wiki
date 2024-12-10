@@ -11,6 +11,7 @@ Collected information, pertaining to the Sovol-SV08 3D printer.
 [[Hotend, Nozzles]]
 
 * Software:
+
 [[configuration]]
 
 [[root]]
