@@ -2,6 +2,11 @@ It seems that some users had problems setting up time zone properly. Not doing s
 
 According Sovol, there is no way right now to change it - which is drivel: as the installed OS is Debian based, timezone can be changed as it's done on a Debian system.
 
-* Log into the printer with ssh:     `ssh sovol@<name_or_address>`    (passwd: sovol)
-* become root:                       `sudo sh`
-* change timezone:                   `dpkg-reconfigure tzdata`
+Log into the printer with ssh:  
+`ssh sovol@<printer_name_or_address>`    (passwd: sovol)
+
+become root:  
+`sudo sh`
+
+change timezone:  
+`dpkg-reconfigure tzdata`
