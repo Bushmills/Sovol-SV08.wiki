@@ -6,5 +6,5 @@
 
 * Interesting problem with timelapse when "Park Toolhead", which drives toolshead to a corner before taking a snapshot between layers, is enabled: Printer tries to drive to a position which it mechanically can't, then fails to return to proper object position, presumably as a result of belt skipping. I'll, for now, disable "Park Toolhead" option.
 
-* /etc/rc.local - executed during boot - changes to /home/sovol/klipper directory, where it executed "make flash". But, the Makefile in that directory doesn't have any entry for flash.
+* /etc/rc.local - executed during boot - changes to /home/sovol/klipper directory, where it executes "make flash". But, the Makefile in that directory doesn't have any entry for flash.
 
