@@ -1,6 +1,6 @@
 The CPU fan runs continuously on 100% power. This is due to a flawed configuration, and easy to fix using the [instructions from this Youtube video](https://www.youtube.com/watch?v=t3RJ5DbOdcs).  
 Short version:
-Open Klipper web frontend, go to "Machine" configuration menu item, select "printer.cfg" file, create a copy, then got to line 375, where this section can be found:
+Open Klipper web frontend, go to "Machine" configuration menu item, select "printer.cfg" file, create a copy, then go to line 375, where this section can be found:
 
 `[fan_generic fan3] # exhaust fan`  
 `pin: PA2`  
