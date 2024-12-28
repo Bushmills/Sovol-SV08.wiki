@@ -8,8 +8,8 @@
 
 * /etc/rc.local - executed during boot - changes to /home/sovol/klipper directory, where it executes "make flash". But, the Makefile in that directory doesn't have any entry for flash.
 
-* /home/sovol/printer_data/config/printer.cfg
-IN section [output_pin main_led] has light been configured with a PWM cycle time of 5 (seconds!). This is ok, when setting light to either 0 or 100% brightness - which is what the macros do.
+* /home/sovol/printer_data/config/printer.cfg  
+In section [output_pin main_led] has light been configured with a PWM cycle time of 5 (seconds!). This is ok, when setting light to either 0 or 100% brightness - which is what the macros do.
 Any value between causes the light to flash on and off once every 5 seconds, which may work well as warning light, but not to dim illumination.
 Setting a cycle time in the milliseconds range will fix that. A PWM cycle which is in sync with the camera frame rate, or is considerably higher reduces aliasing effects like a horizontal bar moving vertically through the picture.
 I've set it now to 200 Hz, using cycle_time: 0.005
