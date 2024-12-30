@@ -1,4 +1,4 @@
-The printer appears to be running a rather vanilla version of [[Armbian]], with an [[ssh]] server installed and running.
+The printer appears to be running a rather vanilla version of [[Armbian]], with an [[ssh]] server installed and running. In any case is it Debian based, and uses Debian repos for packages.
 
 Default login is
 * user: sovol
