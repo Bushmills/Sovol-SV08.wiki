@@ -17,13 +17,14 @@ In version 2.4.6 of firmware, these setting are found in the file /etc/X11/xorg.
 ``  Option        "DPMS" "true"``  
 ``EndSection``  
 
-`` Section "ServerFlags"  
-``      	Option			"BlankTime" "0"  
-``      	Option			"StandbyTime" "0"  
-``      	Option			"SuspendTime" "0"  
-``        Option			"OffTime" "0"  
-`` EndSection  
-``  
+``Section "ServerFlags"``
+``   Option			"BlankTime" "0"``  
+``   Option			"StandbyTime" "0"``  
+``   Option			"SuspendTime" "0"``  
+``   Option			"OffTime" "0"``  
+``EndSection``
+
+  
 `` Section "Device"  
 ``        Identifier "default"  
 ``        Driver "fbdev"  
