@@ -27,7 +27,7 @@ In version 2.4.6 of firmware, these setting are found in the file /etc/X11/xorg.
 ``Section "Device"``  
 ``   Identifier "default"``  
 ``   Driver "fbdev"``  
-``#  Option "Rotate" "UD"    # "CW" (clockwise, 90 degrees), "UD" (upside down, 180 degrees) and "CCW" (counter clockwise, 270 degrees)``  
+``#  Option "Rotate" "UD"    # "CW" (clockwise), "UD" (upside down), "CCW" (counter clockwise)``  
 ``EndSection``  
   
 ``Section "InputClass"``  
