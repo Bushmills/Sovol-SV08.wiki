@@ -17,7 +17,7 @@ In version 2.4.6 of firmware, these setting are found in the file /etc/X11/xorg.
 ``  Option        "DPMS" "true"``  
 ``EndSection``  
 
-``Section "ServerFlags"``
+``Section "ServerFlags"``  
 ``   Option			"BlankTime" "0"``  
 ``   Option			"StandbyTime" "0"``  
 ``   Option			"SuspendTime" "0"``  
@@ -25,16 +25,16 @@ In version 2.4.6 of firmware, these setting are found in the file /etc/X11/xorg.
 ``EndSection``
 
   
-`` Section "Device"  
-``        Identifier "default"  
-``        Driver "fbdev"  
-`` #        Option "Rotate" "UD"	# "CW" (clockwise, 90 degrees), "UD" (upside down, 180 degrees) and ``"CCW" (counter clockwise, 270 degrees)  
-`` EndSection  
-``  
-`` Section "InputClass"  
-``    Identifier "touchscreen catchall"  
-``    MatchIsTouchscreen "on"  
-`` #    Option "CalibrationMatrix" "-1 0 1 0 -1 1 0 0 1"  
-`` EndSection  
+``Section "Device"``  
+``   Identifier "default"``  
+``   Driver "fbdev"``  
+``#  Option "Rotate" "UD"	# "CW" (clockwise, 90 degrees), "UD" (upside down, 180 degrees) and ``"CCW" (counter clockwise, 270 degrees)``  
+``EndSection``  
+  
+``Section "InputClass"``  
+``   Identifier "touchscreen catchall"``  
+``   MatchIsTouchscreen "on"``  
+``#  Option "CalibrationMatrix" "-1 0 1 0 -1 1 0 0 1"``  
+``EndSection``  
 
 As shown above is the display set to no rotation, due to the "Rotate" option line being commented out. The CalibrationMatrix line undoes rotation of touch screen input.
