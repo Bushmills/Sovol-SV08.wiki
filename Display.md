@@ -12,12 +12,10 @@ Screen contents are rotated by 180°, therefore may the display connectors be on
 In version 2.4.6 of firmware, these setting are found in the file /etc/X11/xorg.conf.d/01-dbbian-defaults.conf:
 
 
-``
-Section "Monitor"  
-        Identifier		"Monitor0"  
-        Option			"DPMS" "true"  
-EndSection  
-``
+``Section "Monitor"  
+``  Identifier    "Monitor0"  
+``  Option        "DPMS" "true"  
+``EndSection  
 
 `` Section "ServerFlags"  
 ``      	Option			"BlankTime" "0"  
