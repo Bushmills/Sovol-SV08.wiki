@@ -4,9 +4,7 @@ As far is the main LED controlled remotely, and the display backlight can be at 
 
 Changes to printer setup and additions to Node-RED in order to control the printer are described on these pages.
 
-(remote control: main led)[main led]
+[remote control: main led](main_led)
 
-(remote control: display backlight color)[display backlight]
-
-
+[remote control: display backlight color](display_backlight)
 
