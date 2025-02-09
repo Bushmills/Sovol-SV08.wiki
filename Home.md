@@ -17,3 +17,5 @@ Collected information, pertaining to the Sovol-SV08 3D printer.
 [[root]]
 
 [[Quirks]]
+
+[[remote control]]
