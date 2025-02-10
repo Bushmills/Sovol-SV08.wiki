@@ -6,6 +6,7 @@ As it is easy to let Node-RED respond to any received MQTT messages, by extensio
 
 Changes to printer setup and additions to Node-RED in order to control the printer are described on these pages.
 
+* Control brightness of SV08 main LED from a Node-RED flow:
 [remote control: main led](main_led)
 
 [remote control: display backlight color](display_backlight)
